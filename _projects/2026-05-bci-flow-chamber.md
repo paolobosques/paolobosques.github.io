@@ -8,7 +8,7 @@ affiliation: "University of New South Wales, Graduate School of Biomedical Engin
 context: "Supervised research with Dr. Amr Al Abed"
 location: "Sydney, NSW, Australia"
 header:
-  teaser: projects/bci-flow-chamber.png
+  teaser: bci-flow-chamber.png
 pdfurl: /files/projects/bci-flow-chamber.pdf
 ---
 
