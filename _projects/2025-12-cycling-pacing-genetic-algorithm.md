@@ -7,7 +7,7 @@ date_range: "December 2025"
 affiliation: "Independent project"
 location: "Swarthmore, PA, USA"
 header:
-  teaser: projects/cycling-pacing.png
+  teaser: cycling-pacing.png
 pdfurl: /files/projects/cycling-pacing.pdf
 ---
 
