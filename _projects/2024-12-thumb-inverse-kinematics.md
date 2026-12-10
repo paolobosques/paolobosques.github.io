@@ -7,7 +7,7 @@ date_range: "October – December 2024"
 affiliation: "Independent project"
 location: "Swarthmore, PA, USA"
 header:
-  teaser: thumb-movement.png
+  teaser: thumb-movement.gif
 pdfurl: /files/projects/thumb-inverse-kinematics.pdf
 ---
 
