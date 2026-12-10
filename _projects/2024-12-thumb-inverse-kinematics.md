@@ -8,7 +8,9 @@ affiliation: "Independent project"
 location: "Swarthmore, PA, USA"
 header:
   teaser: thumb-movement.gif
-pdfurl: /files/projects/thumb-inverse-kinematics.pdf
+<embed src='files/projects/thumb-inverse-kinematics.pdf' type='application/pdf' width='100%' height='500px'>
+
 ---
+
 
 This project solved the inverse kinematics problem for the human thumb numerically in Python. A damped Jacobian pseudoinverse drives the fingertip toward target positions while remaining stable near singular configurations, and a null-space optimization term uses the remaining redundancy to minimize total joint-angle change and keep each joint within its anatomical range of motion.
