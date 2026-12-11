@@ -8,8 +8,8 @@ affiliation: "University of New South Wales, Graduate School of Biomedical Engin
 context: "Supervised research with Dr. Amr Al Abed"
 location: "Sydney, NSW, Australia"
 header:
-  teaser: bci-flow-chamber.png
-pdfurl: /files/projects/bci-flow-chamber.pdf
+  teaser: outlet.png
+# pdfurl: /files/projects/bci-flow-chamber.pdf
 ---
 
 This project redesigned the chamber and fluid outlet used to test brain–computer interface electrode chips under flow. Chamber geometry was modeled in Blender, flow fields were simulated in COMSOL Multiphysics, and results were post-processed in MATLAB to evaluate candidate designs. The final design reduced the mean flow velocity at the chip surface by 90% compared with the previous chamber, creating conditions gentle enough for fluid-interaction testing over the optrode to proceed.
